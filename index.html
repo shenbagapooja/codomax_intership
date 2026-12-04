@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">TASK<span>LY.</span></h2>
+
+            <nav>
+                <a href="#" class="active">⌂ Dashboard</a>
+                <a href="#tasks">▣ My Tasks</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay focused.</p>
+                <p>Get things done!</p>
+            </div>
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Navigation -->
+            <header class="topbar">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search tasks...">
+                </div>
+
+                <div class="profile">
+                    <span>✦</span>
+                    <span class="profile-icon">U</span>
+                </div>
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome">
+                <div>
+                    <p class="subtitle">YOUR PERSONAL PRODUCTIVITY SPACE</p>
+                    <h1>Own Your <span>Day.</span></h1>
+                    <p>Plan your tasks. Stay organized. Make it happen.</p>
+                </div>
+            </section>
+
+
+            <!-- Task Overview -->
+            <section class="overview">
+
+                <div class="overview-card">
+                    <p>Total Tasks</p>
+                    <h2 id="total-count">0</h2>
+                </div>
+
+                <div class="overview-card">
+                    <p>Completed</p>
+                    <h2 id="completed-count">0</h2>
+                </div>
+
+                <div class="overview-card">
+                    <p>Pending</p>
+                    <h2 id="pending-count">0</h2>
+                </div>
+
+            </section>
+
+
+            <!-- Task Management -->
+            <section class="task-section" id="tasks">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="subtitle">STAY ON TRACK</p>
+                        <h2>My Tasks</h2>
+                    </div>
+                </div>
+
+                <!-- Add Task -->
+                <form id="task-form" class="add-task-form">
+
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done?"
+                        required
+                    >
+
+                    <button type="submit" id="add-button">
+                        + Add Task
+                    </button>
+
+                </form>
+
+                <!-- Task List -->
+                <div id="task-list" class="task-list">
+
+                    <div class="empty-message">
+                        <h3>No tasks yet!</h3>
+                        <p>Add your first task to get started.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
